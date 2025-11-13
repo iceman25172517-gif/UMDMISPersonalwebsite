@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#7a0019">
+    <style>/* page-specific tweaks if needed */</style>
+    <script defer>
+        document.addEventListener('DOMContentLoaded',()=>{
+            const here = document.querySelector('.tab[href="index.html"]');
+            if(here) here.classList.add('active');
+        });
+    </script>
+    </head>
+<body class="site">
+    <nav class="topnav">
+        <div class="topnav-inner">
+            <a class="brand" href="index.html">UMD<span class="gold">•</span>Portfolio</a>
+            <div class="tabs">
+                <a class="tab" href="index.html">Home</a>
+                <a class="tab" href="hobbies.html">Hobbies</a>
+                <a class="tab" href="discover.html">Discover</a>
+                <a class="tab" href="resume.html">Resume</a>
+                <a class="tab" href="career.html">Career Interests</a>
+                <a class="tab" href="game.html">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero section">
+            <img class="headshot" src="Picture of me.jpg" alt="Professional headshot">
+            <div>
+                <h1>Hello, I'm <span class="gold">Bryce Ferguson</span></h1>
+                <p>Welcome to my personal site. I’m a student at the University of Minnesota Duluth, passionate about learning, building, and growing through technology and teamwork. Explore my hobbies, discover UMD, view my resume, and check out my career interests—and try the interactive game!</p>
+                <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+                    <a class="btn" href="resume.html">View Resume</a>
+                    <a class="btn outline" href="game.html">Play Game</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Hobbies Preview</h2>
+            <div class="grid cols-2">
+                <div class="card">
+                    <img src="Basketball Picture.JPG" alt="Basketball">
+                    <h3>Basketball</h3>
+                    <p>Teamwork, discipline, and the thrill of the game. This is one of my favorite ways to stay active and connect with others.</p>
+                </div>
+                <div class="card">
+                    <img src="Golf picture.jpeg" alt="Golf">
+                    <h3>Golf</h3>
+                    <p>Patience and precision—golf helps me focus, reset, and enjoy the outdoors.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Welcome Video</h2>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video class="video" controls>
+                        <source src="Welcome video 2.mov" type="video/quicktime">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>About Me</h2>
+            <p id="about-text">I am a Freshman at the University of Minnesota Duluth. I am majoring in Finance. I enjoy being active and spending time outdoors.</p>
+        </section>
+
+        <footer>
+            © <span id="y"></span> Bryce Ferguson • University of Minnesota Duluth
+        </footer>
+    </div>
+    <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

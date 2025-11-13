@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover UMD & Duluth | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script defer>
+        document.addEventListener('DOMContentLoaded',()=>{
+            const here = document.querySelector('.tab[href="discover.html"]');
+            if(here) here.classList.add('active');
+        });
+    </script>
+</head>
+<body class="site">
+    <nav class="topnav">
+        <div class="topnav-inner">
+            <a class="brand" href="index.html">UMD<span class="gold">•</span>Portfolio</a>
+            <div class="tabs">
+                <a class="tab" href="index.html">Home</a>
+                <a class="tab" href="hobbies.html">Hobbies</a>
+                <a class="tab" href="discover.html">Discover</a>
+                <a class="tab" href="resume.html">Resume</a>
+                <a class="tab" href="career.html">Career Interests</a>
+                <a class="tab" href="game.html">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="section">
+            <h1>Discover UMD & Duluth</h1>
+            <p>I choose the University of Minnesota Duluth because it is close to home, it will give me a good education, and because I got a good scholarship for going.</p>
+        </header>
+
+
+        <section class="section">
+            <h2>Life in Duluth</h2>
+            <p id="about-duluth">I like the view of the lake. I also like the Golf courses around the Duluth area.</p>
+        </section>
+
+        <section class="section">
+            <h2>UMD Marketing Video</h2>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video class="video" controls>
+                        <source src="Why we went to umd video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+            <p class="video-credit">Created by Bryce, Tanner, Wesley, Medho and Ben</p>
+        </section>
+
+        <section class="section">
+            <h2>Campus Highlights</h2>
+            <p>My favorite spot on campus is the burrito place in the food court. I also enjoy the 3rd floor of the library because it is one of the quiet floors.</p>
+        </section>
+
+        <footer>
+            © <span id="y"></span> Bryce Ferguson • University of Minnesota Duluth
+        </footer>
+    </div>
+    <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
+
+

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Flight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="game-shell">
+        <header class="game-header">
+            <a class="back-link" href="index.html">⟵ Home</a>
+            <h1 class="game-title">Neon Flight</h1>
+            <div class="header-spacer"></div>
+        </header>
+
+        <main class="game-stage">
+            <canvas id="gameCanvas" width="480" height="720" aria-label="Neon Flight game canvas"></canvas>
+
+            <div class="hud">
+                <div class="score">0</div>
+                <button id="pauseBtn" class="ui-btn ghost" aria-label="Pause or resume" title="Pause/Resume">❚❚</button>
+            </div>
+
+            <div id="menuOverlay" class="overlay visible" role="dialog" aria-modal="true">
+                <div class="panel">
+                    <h2>Choose Difficulty</h2>
+                    <p class="subtitle">Tap or press space to flap</p>
+                    <div class="mode-grid">
+                        <button class="mode-btn" data-mode="easy">
+                            <span class="mode">Easy</span>
+                            <span class="hint">Wide gaps • Calm speed</span>
+                        </button>
+                        <button class="mode-btn" data-mode="medium">
+                            <span class="mode">Medium</span>
+                            <span class="hint">Balanced challenge</span>
+                        </button>
+                        <button class="mode-btn" data-mode="hard">
+                            <span class="mode">Hard</span>
+                            <span class="hint">Tight gaps • Fast pace</span>
+                        </button>
+                    </div>
+                    <div class="best-line">Best: <span id="bestScore">0</span></div>
+                </div>
+            </div>
+
+            <div id="gameOverOverlay" class="overlay" role="dialog" aria-modal="true">
+                <div class="panel">
+                    <h2>Game Over</h2>
+                    <p class="final-score">Score: <span id="finalScore">0</span></p>
+                    <p class="best-line">Best: <span id="bestScoreEnd">0</span></p>
+                    <div class="actions">
+                        <button id="restartBtn" class="ui-btn primary">Restart</button>
+                        <button id="menuBtn" class="ui-btn ghost">Main Menu</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="game-footer">
+            <div class="legend">
+                <span>Controls: Space / Click / Tap to flap • P to pause</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
+
+
+
+

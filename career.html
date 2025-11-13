@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Interests | Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script defer>
+        document.addEventListener('DOMContentLoaded',()=>{
+            const here = document.querySelector('.tab[href="career.html"]');
+            if(here) here.classList.add('active');
+        });
+    </script>
+</head>
+<body class="site">
+    <nav class="topnav">
+        <div class="topnav-inner">
+            <a class="brand" href="index.html">UMD<span class="gold">•</span>Portfolio</a>
+            <div class="tabs">
+                <a class="tab" href="index.html">Home</a>
+                <a class="tab" href="hobbies.html">Hobbies</a>
+                <a class="tab" href="discover.html">Discover</a>
+                <a class="tab" href="resume.html">Resume</a>
+                <a class="tab" href="career.html">Career Interests</a>
+                <a class="tab" href="game.html">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="section">
+            <h1>Career Interests</h1>
+            <p>Below are two companies I’m excited about. Contact details and why I’m a fit are included.</p>
+        </header>
+
+        <section class="grid cols-2 section">
+            <div class="card">
+                <h2>Cirrus</h2>
+                <p><strong>Role:</strong> Finance Internship</p>
+                <p><strong>Why I'm interested:</strong> It's close to where I live and it would set me up well for the future.</p>
+                <p><strong>Qualifications:</strong> Tech savvy and willing to learn.</p>
+                <p><strong>Contact:</strong> <a href="https://cirrusaircraft.com/" target="_blank">https://cirrusaircraft.com/</a></p>
+            </div>
+            <div class="card">
+                <h2>Allete</h2>
+                <p><strong>Role:</strong> Operations Budget Analyst Intern</p>
+                <p><strong>Why I'm interested:</strong> It's close to where I live and it would set me up well for the future.</p>
+                <p><strong>Qualifications:</strong> Tech savvy and willing to learn.</p>
+                <p><strong>Contact:</strong> <a href="https://www.allete.com/careers" target="_blank">https://www.allete.com/careers</a></p>
+            </div>
+        </section>
+
+        <footer>
+            © <span id="y"></span> Bryce Ferguson • University of Minnesota Duluth
+        </footer>
+    </div>
+    <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
